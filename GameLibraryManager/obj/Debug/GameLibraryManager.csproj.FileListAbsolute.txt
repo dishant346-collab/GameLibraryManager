@@ -1,0 +1,7 @@
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\GameLibraryManager.exe.config
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\GameLibraryManager.exe
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\GameLibraryManager.pdb
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\GameLibraryManager.csproj.AssemblyReference.cache
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\GameLibraryManager.csproj.CoreCompileInputs.cache
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\GameLibraryManager.exe
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\GameLibraryManager.pdb

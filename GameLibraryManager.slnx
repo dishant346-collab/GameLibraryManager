@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameLibraryManager.Tests/GameLibraryManager.Tests.csproj" />
+  <Project Path="GameLibraryManager/GameLibraryManager.csproj" Id="68fb737f-8a17-48b0-a25c-179b14100e2b" />
+</Solution>

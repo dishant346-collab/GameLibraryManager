@@ -1,0 +1,56 @@
+[
+  {
+    "Id": 101,
+    "Username": "John",
+    "Stats": [
+      {
+        "GameName": "Valorant",
+        "HoursPlayed": 50.5,
+        "HighScore": 2500
+      },
+      {
+        "GameName": "Minecraft",
+        "HoursPlayed": 100,
+        "HighScore": 0
+      }
+    ]
+  },
+  {
+    "Id": 102,
+    "Username": "Alice",
+    "Stats": [
+      {
+        "GameName": "Tetris",
+        "HoursPlayed": 5,
+        "HighScore": 9999
+      }
+    ]
+  },
+  {
+    "Id": 103,
+    "Username": "Ellium",
+    "Stats": [
+      {
+        "GameName": "baseball",
+        "HoursPlayed": 2,
+        "HighScore": 55
+      }
+    ]
+  },
+  {
+    "Id": 104,
+    "Username": "Bob",
+    "Stats": [
+      {
+        "GameName": "Fortnite",
+        "HoursPlayed": 5,
+        "HighScore": 1500
+      },
+      {
+        "GameName": "Minecraft",
+        "HoursPlayed": 4,
+        "HighScore": 977
+      }
+    ]
+  }
+]

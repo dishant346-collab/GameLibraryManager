@@ -1,0 +1,15 @@
+11/24/2025 1:07:21 PM: Player added: John (ID: 101)
+11/24/2025 1:07:41 PM: Player added: Alice (ID: 102)
+11/24/2025 1:08:07 PM: Stat added for player John: Valorant
+11/24/2025 1:08:27 PM: Stat added for player Alice: Tetris
+11/24/2025 1:10:38 PM: Stat added for player John: Minecraft
+11/24/2025 1:11:34 PM: Players sorted by total score (descending).
+11/24/2025 5:03:17 PM: Player added: Ellium (ID: 103)
+11/24/2025 5:03:46 PM: Stat added for player Ellium: baseball
+11/24/2025 5:04:19 PM: Players sorted by total score (descending).
+11/25/2025 1:08:59 PM: Players sorted by total score (descending).
+11/25/2025 1:45:44 PM: Player added: Bob (ID: 104)
+11/25/2025 1:46:08 PM: Stat added for player Bob: Fortnite
+11/25/2025 1:46:34 PM: New stat added for player Bob: Minecraft - 4 hrs, Score: 977
+11/25/2025 1:47:18 PM: Players sorted by total score (descending).
+11/25/2025 1:47:38 PM: Players sorted by total hours played (descending).

@@ -1,0 +1,15 @@
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.exe
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.dll.config
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.deps.json
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.runtimeconfig.json
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.dll
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\bin\Debug\net8.0\GameLibraryManager.pdb
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.AssemblyInfoInputs.cache
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.AssemblyInfo.cs
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.csproj.CoreCompileInputs.cache
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.dll
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\refint\GameLibraryManager.dll
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.pdb
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\GameLibraryManager.genruntimeconfig.cache
+D:\WORKS\Pj 822 dishant\GameLibraryManager\GameLibraryManager\GameLibraryManager\obj\Debug\net8.0\ref\GameLibraryManager.dll
